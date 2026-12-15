@@ -10,6 +10,7 @@ requires-python = ">=3.14"
 dependencies = [
     "pandas>=3.1.2",
     "regex>=2026.12.10",
+    "tiktoken>=0.14.0",
 ]
 
 [project.scripts]
